@@ -1,0 +1,13 @@
+---
+layout: baza
+klasa: wpis
+---
+<article>
+<div class="plansza">
+<h1>{{ page.title | escape }}</h1>
+<p>{% include data.html d=page.date %}</p>
+</div>
+<div class="tekst">
+{{ content }}
+</div>
+</article>

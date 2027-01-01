@@ -1,0 +1,20 @@
+---
+layout: baza
+klasa: glowna
+---
+{% assign najnowszy = site.posts.first %}
+{% if najnowszy %}
+<a class="plansza" href="{{ najnowszy.url | relative_url }}">
+<h1>{{ najnowszy.title | escape }}</h1>
+<p>{% include data.html d=najnowszy.date %}</p>
+</a>
+{% endif %}
+{% if site.posts.size > 1 %}
+<nav class="napisy" aria-label="Wcześniejsze podsumowania">
+<ul>
+{% for p in site.posts offset:1 %}
+<li><a href="{{ p.url | relative_url }}"><span>{% include data.html d=p.date %}</span><strong>{{ p.title | escape }}</strong></a></li>
+{% endfor %}
+</ul>
+</nav>
+{% endif %}
