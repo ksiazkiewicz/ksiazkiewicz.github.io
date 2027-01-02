@@ -11,47 +11,6 @@
 
 - ocena: "4"
   seriale:
-    - tytul: "Line of Duty - Wydział wewnętrzny"
-      oryginalny: "Line of Duty"
-      sezon: 6
-      odcinki: "7"
-      platforma: "DVD"
-      imdb: tt2303687
-      filmweb: "https://www.filmweb.pl/serial/Line+of+Duty+Wydzia%C5%82+wewn%C4%99trzny-2012-658891"
-    - tytul: "Wdowia Zatoka"
-      oryginalny: "Widow's Bay"
-      sezon: 1
-      odcinki: "10"
-      platforma: "Apple TV+"
-      imdb: tt33332385
-      filmweb: "https://www.filmweb.pl/serial/Wdowia+zatoka-2026-10116159"
-    - tytul: "Półbrat"
-      oryginalny: "Half Man"
-      sezon: 1
-      odcinki: "6"
-      platforma: "HBO Max"
-      imdb: tt32767294
-      filmweb: "https://www.filmweb.pl/serial/P%C3%B3%C5%82brat-2026-10055972"
-    - tytul: "Dżentelmeni"
-      oryginalny: "The Gentlemen"
-      sezon: 2
-      odcinki: "8"
-      platforma: "Netflix"
-      imdb: tt13210838
-      filmweb: "https://www.filmweb.pl/serial/D%C5%BCentelmeni-2024-10010385"
-    - tytul: "The Pitt"
-      sezon: 2
-      odcinki: "15"
-      platforma: "HBO Max"
-      imdb: tt31938062
-      filmweb: "https://www.filmweb.pl/serial/The+Pitt-2025-10050978"
-    - tytul: "Strefa gangsterów"
-      oryginalny: "MobLand"
-      sezon: 2
-      odcinki: "10"
-      platforma: "SkyShowtime"
-      imdb: tt31510819
-      filmweb: "https://www.filmweb.pl/serial/Strefa+gangster%C3%B3w-2025-10074840"
     - tytul: "Obsesja"
       oryginalny: "Furious"
       sezon: 1
@@ -59,12 +18,53 @@
       platforma: "Disney+"
       imdb: tt36303968
       filmweb: "https://www.filmweb.pl/serial/Obsesja-2026-10127267"
+    - tytul: "Wdowia Zatoka"
+      oryginalny: "Widow's Bay"
+      sezon: 1
+      odcinki: "10"
+      platforma: "Apple TV+"
+      imdb: tt33332385
+      filmweb: "https://www.filmweb.pl/serial/Wdowia+zatoka-2026-10116159"
+    - tytul: "The Pitt"
+      sezon: 2
+      odcinki: "15"
+      platforma: "HBO Max"
+      imdb: tt31938062
+      filmweb: "https://www.filmweb.pl/serial/The+Pitt-2025-10050978"
     - tytul: "Wśród nocnej ciszy"
       sezon: 1
       odcinki: "6"
       platforma: "HBO Max"
       imdb: tt38961437
       filmweb: "https://www.filmweb.pl/serial/W%C5%9Br%C3%B3d+nocnej+ciszy-2026-10098719"
+    - tytul: "Półbrat"
+      oryginalny: "Half Man"
+      sezon: 1
+      odcinki: "6"
+      platforma: "HBO Max"
+      imdb: tt32767294
+      filmweb: "https://www.filmweb.pl/serial/P%C3%B3%C5%82brat-2026-10055972"
+    - tytul: "Line of Duty - Wydział wewnętrzny"
+      oryginalny: "Line of Duty"
+      sezon: 6
+      odcinki: "7"
+      platforma: "DVD"
+      imdb: tt2303687
+      filmweb: "https://www.filmweb.pl/serial/Line+of+Duty+Wydzia%C5%82+wewn%C4%99trzny-2012-658891"
+    - tytul: "Strefa gangsterów"
+      oryginalny: "MobLand"
+      sezon: 2
+      odcinki: "10"
+      platforma: "SkyShowtime"
+      imdb: tt31510819
+      filmweb: "https://www.filmweb.pl/serial/Strefa+gangster%C3%B3w-2025-10074840"
+    - tytul: "Dżentelmeni"
+      oryginalny: "The Gentlemen"
+      sezon: 2
+      odcinki: "8"
+      platforma: "Netflix"
+      imdb: tt13210838
+      filmweb: "https://www.filmweb.pl/serial/D%C5%BCentelmeni-2024-10010385"
 
 - ocena: "3,5"
   seriale:
