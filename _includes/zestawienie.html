@@ -18,7 +18,7 @@
 {% if s.oryginalny %}<p class="oryginalny" lang="">{{ s.oryginalny | escape }}</p>{% endif %}
 <p>Sezon {{ s.sezon }}, {{ n }}&nbsp;{{ slowo }}{% if s.odcinki contains "*" %}*{% endif %}</p>
 <p>{{ s.platforma | escape }}</p>
-<p class="linki"><a href="https://www.imdb.com/title/{{ s.imdb }}/" aria-label="{{ s.tytul | escape }} w IMDb">IMDb</a> <a href="{{ s.filmweb }}" aria-label="{{ s.tytul | escape }} w Filmwebie">Filmweb</a></p>
+<p class="linki"><a href="https://www.imdb.com/title/{{ s.imdb }}/" target="_blank" rel="noopener" aria-label="{{ s.tytul | escape }} w IMDb (nowa karta)">IMDb</a> <a href="{{ s.filmweb }}" target="_blank" rel="noopener" aria-label="{{ s.tytul | escape }} w Filmwebie (nowa karta)">Filmweb</a></p>
 </li>
 {%- endfor %}
 </ul>

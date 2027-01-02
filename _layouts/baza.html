@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {%- assign nazwa = site.title -%}
-{%- if nazwa == "" or nazwa == nil -%}{%- assign nazwa = "ksiazkiewicz.com" -%}{%- endif %}
-<title>{% if page.title %}{{ page.title | escape }} | {% endif %}{{ nazwa | escape }}</title>
+{%- if nazwa == "" or nazwa == nil -%}{%- assign nazwa = site.description -%}{%- endif %}
+<title>{{ page.title | default: nazwa | escape }}</title>
 <meta name="description" content="{{ page.opis | default: site.description | escape }}">
 <meta property="og:title" content="{{ page.title | default: nazwa | escape }}">
 <meta property="og:description" content="{{ page.opis | default: site.description | escape }}">
