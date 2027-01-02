@@ -10,4 +10,7 @@ klasa: wpis
 <div class="tekst">
 {{ content }}
 </div>
+{% if page.zestawienie %}{% assign dane = site.data[page.zestawienie] %}<div class="zestawienie">
+{% include zestawienie.html dane=dane %}
+</div>{% endif %}
 </article>

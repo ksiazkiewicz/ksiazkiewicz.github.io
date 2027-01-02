@@ -21,11 +21,13 @@ a:focus-visible{outline:2px solid var(--napisy);outline-offset:4px}
 .plansza h1{margin:0;font:800 clamp(3.5rem,15vw,12rem)/1 Archivo,sans-serif;font-stretch:62%;letter-spacing:-.01em;text-wrap:balance;overflow-wrap:anywhere}
 .plansza p{margin:1.5rem 0 0;color:var(--mgla);font:400 1.0625rem/1.4 Archivo,sans-serif}
 .glowna .plansza{flex:1 0 auto;min-height:calc(100svh - 2*var(--pas-h))}
+/* gdy są starsze wpisy, plansza zostawia miejsce na ich listę na pierwszym ekranie */
+.glowna .plansza:has(+.napisy){padding-block:2.5rem;min-height:calc(100svh - var(--pas-h) - 15rem)}
 a.plansza:focus-visible{outline-offset:-6px}
 a.plansza:hover h1{color:var(--napisy)}
 
 /* lista w układzie napisów końcowych */
-.napisy{padding:1rem 1.25rem 7rem;font-family:Archivo,sans-serif}
+.napisy{padding:1rem 1.25rem 4rem;font-family:Archivo,sans-serif}
 .napisy ul{list-style:none;margin:0 auto;padding:0;max-width:60rem}
 .napisy a{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;align-items:baseline;padding:.45rem 0;color:inherit;text-decoration:none}
 .napisy span{text-align:right;color:var(--mgla);font-size:1.0625rem}
@@ -54,4 +56,37 @@ a.plansza:hover h1{color:var(--napisy)}
   .napisy a{gap:1rem}
   .napisy span{font-size:.9375rem}
   .napisy strong{font-size:1.125rem}
+}
+
+/* zestawienie seriali: im wyższa ocena, tym większy plakat */
+.wpis .tekst:has(+.zestawienie){padding-bottom:1rem;text-align:center}
+.zestawienie{max-width:76rem;margin:0 auto;padding:0 1.25rem 6rem;font:400 1rem/1.4 Archivo,sans-serif}
+.ocena{padding-top:4rem}
+.ocena h2{margin:0 0 1.75rem;text-align:center;font-weight:700;font-size:2.5rem;line-height:1.1;font-stretch:75%}
+.ocena ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:2.5rem 1.5rem}
+.ocena li{width:var(--szer)}
+.ocena{--szer:11rem}
+.o4-5,.o5{--szer:20rem}
+.o4{--szer:15rem}
+.o3,.o2-5,.o2,.o1-5,.o1{--szer:9rem}
+.plakat{aspect-ratio:2/3;margin-bottom:.85rem;background:var(--pas);display:flex;align-items:center;justify-content:center;overflow:hidden;container-type:inline-size}
+.plakat img{width:100%;height:100%;object-fit:cover;display:block}
+.plakat span{padding:0 8%;text-align:center;color:var(--mgla);font-weight:800;font-stretch:62%;font-size:17cqw;line-height:1;text-wrap:balance;overflow-wrap:anywhere}
+.ocena h3{margin:0 0 .15rem;font-weight:600;font-size:1.125rem;line-height:1.2}
+.o4-5 h3,.o5 h3{font-size:1.5rem}
+.o4 h3{font-size:1.25rem}
+.ocena p{margin:0;color:var(--mgla);font-size:.9375rem}
+.ocena .oryginalny{margin-bottom:.35rem;color:var(--swiatlo)}
+.linki{display:flex;gap:1rem}
+.linki a{padding:.35rem 0}
+.zrodlo{margin-top:5rem;text-align:center;color:var(--mgla);font-size:.875rem}
+.zrodlo p{max-width:36rem;margin:.75rem auto 0}
+@media(max-width:34rem){
+  .ocena{--szer:calc(50% - .5rem)}
+  .o4-5,.o5{--szer:75%}
+  .o3,.o2-5,.o2,.o1-5,.o1{--szer:calc(33.33% - .67rem)}
+  .ocena ul{gap:2rem 1rem}
+  .o3 h3{font-size:1rem}
+  .ocena p{font-size:.875rem}
+  .o3 .linki{gap:.75rem}
 }

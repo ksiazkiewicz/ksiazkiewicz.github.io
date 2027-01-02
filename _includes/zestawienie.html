@@ -1,0 +1,32 @@
+{%- assign sa_plakaty = false -%}
+{%- for grupa in include.dane %}
+<section class="ocena o{{ grupa.ocena | replace: ',', '-' }}">
+<h2>Ocena {{ grupa.ocena }}</h2>
+<ul>
+{%- for s in grupa.seriale %}
+{%- assign klucz = s.imdb | append: "-" | append: s.sezon -%}
+{%- assign plakat = site.data.plakaty[klucz] -%}
+{%- assign n = s.odcinki | remove: "*" | plus: 0 -%}
+{%- if n == 1 -%}{%- assign slowo = "odcinek" -%}{%- elsif n > 1 and n < 5 -%}{%- assign slowo = "odcinki" -%}{%- else -%}{%- assign slowo = "odcinków" -%}{%- endif %}
+<li>
+<div class="plakat">
+{%- if plakat -%}{%- assign sa_plakaty = true -%}
+<img src="https://image.tmdb.org/t/p/w342{{ plakat }}" srcset="https://image.tmdb.org/t/p/w342{{ plakat }} 342w, https://image.tmdb.org/t/p/w500{{ plakat }} 500w" sizes="(max-width:34rem) 45vw, 16rem" alt="Plakat: {{ s.tytul | escape }}" loading="lazy" width="342" height="513">
+{%- else -%}<span aria-hidden="true">{{ s.oryginalny | default: s.tytul | escape }}</span>{%- endif -%}
+</div>
+<h3>{{ s.tytul | escape }}</h3>
+{% if s.oryginalny %}<p class="oryginalny" lang="">{{ s.oryginalny | escape }}</p>{% endif %}
+<p>Sezon {{ s.sezon }}, {{ n }}&nbsp;{{ slowo }}{% if s.odcinki contains "*" %}*{% endif %}</p>
+<p>{{ s.platforma | escape }}</p>
+<p class="linki"><a href="https://www.imdb.com/title/{{ s.imdb }}/" aria-label="{{ s.tytul | escape }} w IMDb">IMDb</a> <a href="{{ s.filmweb }}" aria-label="{{ s.tytul | escape }} w Filmwebie">Filmweb</a></p>
+</li>
+{%- endfor %}
+</ul>
+</section>
+{%- endfor %}
+{%- if sa_plakaty %}
+<div class="zrodlo">
+{%- for f in site.static_files %}{% if f.path == "/assets/tmdb.svg" %}<a href="https://www.themoviedb.org"><img src="{{ f.path | relative_url }}" alt="TMDB" height="14"></a>{% endif %}{% endfor %}
+<p>Plakaty pochodzą z TMDB. <span lang="en">This product uses the TMDB API but is not endorsed or certified by TMDB.</span></p>
+</div>
+{%- endif %}
