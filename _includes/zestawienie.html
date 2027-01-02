@@ -11,7 +11,7 @@
 <li>
 <div class="plakat">
 {%- if plakat -%}{%- assign sa_plakaty = true -%}
-<img src="https://image.tmdb.org/t/p/w342{{ plakat }}" srcset="https://image.tmdb.org/t/p/w342{{ plakat }} 342w, https://image.tmdb.org/t/p/w500{{ plakat }} 500w" sizes="(max-width:34rem) 45vw, 16rem" alt="Plakat: {{ s.tytul | escape }}" loading="lazy" width="342" height="513">
+<img src="https://image.tmdb.org/t/p/w342{{ plakat }}" srcset="https://image.tmdb.org/t/p/w342{{ plakat }} 342w, https://image.tmdb.org/t/p/w500{{ plakat }} 500w" sizes="(max-width:34rem) 45vw, 11rem" alt="Plakat: {{ s.tytul | escape }}" loading="lazy" width="342" height="513">
 {%- else -%}<span aria-hidden="true">{{ s.oryginalny | default: s.tytul | escape }}</span>{%- endif -%}
 </div>
 <h3>{{ s.tytul | escape }}</h3>
@@ -26,7 +26,7 @@
 {%- endfor %}
 {%- if sa_plakaty %}
 <div class="zrodlo">
-{%- for f in site.static_files %}{% if f.path == "/assets/tmdb.svg" %}<a href="https://www.themoviedb.org"><img src="{{ f.path | relative_url }}" alt="TMDB" height="14"></a>{% endif %}{% endfor %}
+{%- for f in site.static_files %}{% if f.path == "/assets/tmdb.svg" %}<a href="https://www.themoviedb.org"><img src="{{ f.path | relative_url }}" alt="TMDB" height="36"></a>{% endif %}{% endfor %}
 <p>Plakaty pochodzą z TMDB. <span lang="en">This product uses the TMDB API but is not endorsed or certified by TMDB.</span></p>
 </div>
 {%- endif %}
