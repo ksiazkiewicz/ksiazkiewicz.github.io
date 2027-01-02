@@ -14,7 +14,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M0 0h32v32H0z'/%3E%3Cpath fill='%23f3dc7c' d='M0 9h32v14H0z'/%3E%3C/svg%3E">
 {%- assign kroje = "archivo-latin-ext,archivo-latin,newsreader-latin-ext,newsreader-latin,newsreader-latin-ext-kursywa,newsreader-latin-kursywa" | split: "," %}
 {% for k in kroje %}<link rel="stylesheet" href="{{ '/assets/fonts/' | append: k | append: '.css' | relative_url }}">
-{% endfor %}<link rel="stylesheet" href="{{ '/assets/styl.css' | relative_url }}">
+{% endfor %}<link rel="stylesheet" href="{{ '/assets/styl.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 </head>
 <body class="{{ page.klasa | default: layout.klasa }}">
 <header class="pas">
